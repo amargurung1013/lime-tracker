@@ -1,0 +1,4 @@
+title,amount,category,payment_method,date,notes,tags,recurring_status
+Coffee with client,180.00,Food,UPI,2026-05-03,Work meeting,coffee client,0
+Phone bill,699.00,Bills,Card,2026-05-06,Monthly phone plan,subscription,1
+Auto ride,240.00,Transport,Wallet,2026-05-10,Station ride,travel,0
